@@ -36,3 +36,17 @@
     transform: rotate(360deg);
   }
 }
+
+.titulo {
+  color: #007bff; /* azul */
+  text-align: center;
+  margin-top: 30px;
+}
+
+.minha-imagem {
+  display: block;
+  margin: 20px auto;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
